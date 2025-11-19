@@ -11,14 +11,14 @@ export const Home: React.FC<HomeProps> = ({ onNavigate }) => {
     <div className="animate-fadeIn">
       {/* Hero Section */}
       <div className="relative bg-guinee-dark overflow-hidden">
-        <div className="absolute inset-0 opacity-20">
+        <div className="absolute inset-0 opacity-30">
           <img 
-            src="https://picsum.photos/1920/1080?grayscale&blur=2" 
-            alt="Conakry background" 
+            src="https://guinee.un.org/sites/default/files/styles/featured_image/public/2025-08/OK.jpg?itok=iExf0Kih" 
+            alt="Unipod Guinée Innovation" 
             className="w-full h-full object-cover"
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-r from-guinee-dark/90 via-guinee-dark/80 to-transparent"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-guinee-dark/95 via-guinee-dark/85 to-guinee-dark/40"></div>
         
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
           <div className="lg:w-2/3">
@@ -95,9 +95,9 @@ export const Home: React.FC<HomeProps> = ({ onNavigate }) => {
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
               <img 
-                src="https://picsum.photos/800/800?random=2" 
-                alt="Collaboration" 
-                className="rounded-2xl shadow-2xl transform -rotate-3 hover:rotate-0 transition-transform duration-500"
+                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" 
+                alt="Collaboration et Travail d'équipe" 
+                className="rounded-2xl shadow-2xl transform -rotate-2 hover:rotate-0 transition-transform duration-500 object-cover h-full w-full"
               />
             </div>
             <div>
